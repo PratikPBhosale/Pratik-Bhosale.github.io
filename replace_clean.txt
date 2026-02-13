@@ -1,0 +1,3 @@
+# This file was used for git history cleanup
+# All webhook URLs have been removed and replaced with environment variables
+# File can be safely deleted or ignored
